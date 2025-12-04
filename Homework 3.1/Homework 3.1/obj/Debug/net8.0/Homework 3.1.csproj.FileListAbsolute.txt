@@ -1,0 +1,14 @@
+D:\Homeworks Hillel\Homework 3.1\Homework 3.1\bin\Debug\net8.0\Homework 3.1.exe
+D:\Homeworks Hillel\Homework 3.1\Homework 3.1\bin\Debug\net8.0\Homework 3.1.deps.json
+D:\Homeworks Hillel\Homework 3.1\Homework 3.1\bin\Debug\net8.0\Homework 3.1.runtimeconfig.json
+D:\Homeworks Hillel\Homework 3.1\Homework 3.1\bin\Debug\net8.0\Homework 3.1.dll
+D:\Homeworks Hillel\Homework 3.1\Homework 3.1\bin\Debug\net8.0\Homework 3.1.pdb
+D:\Homeworks Hillel\Homework 3.1\Homework 3.1\obj\Debug\net8.0\Homework 3.1.GeneratedMSBuildEditorConfig.editorconfig
+D:\Homeworks Hillel\Homework 3.1\Homework 3.1\obj\Debug\net8.0\Homework 3.1.AssemblyInfoInputs.cache
+D:\Homeworks Hillel\Homework 3.1\Homework 3.1\obj\Debug\net8.0\Homework 3.1.AssemblyInfo.cs
+D:\Homeworks Hillel\Homework 3.1\Homework 3.1\obj\Debug\net8.0\Homework 3.1.csproj.CoreCompileInputs.cache
+D:\Homeworks Hillel\Homework 3.1\Homework 3.1\obj\Debug\net8.0\Homework 3.1.dll
+D:\Homeworks Hillel\Homework 3.1\Homework 3.1\obj\Debug\net8.0\refint\Homework 3.1.dll
+D:\Homeworks Hillel\Homework 3.1\Homework 3.1\obj\Debug\net8.0\Homework 3.1.pdb
+D:\Homeworks Hillel\Homework 3.1\Homework 3.1\obj\Debug\net8.0\Homework 3.1.genruntimeconfig.cache
+D:\Homeworks Hillel\Homework 3.1\Homework 3.1\obj\Debug\net8.0\ref\Homework 3.1.dll
